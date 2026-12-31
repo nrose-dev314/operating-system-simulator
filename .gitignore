@@ -1,0 +1,9 @@
+# Build output
+*.o
+oss
+user
+worker
+
+# Files created when the programs run
+log.txt
+msgq.txt
