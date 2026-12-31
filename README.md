@@ -1,6 +1,6 @@
-# CS 4760: Operating Systems (UMSL, Fall 2026)
+# Operating System Simulator
 
-Six projects that build an operating system simulator in C++ on Linux. An `oss` process plays the operating system: it launches and manages `worker` processes, keeps a simulated system clock in shared memory, and talks to its workers through message queues. Each project builds on the one before it, ending with a scheduler, deadlock detection and virtual memory.
+Six projects from my Fall 2026 Operating Systems course that build an operating system simulator in C++ on Linux. An `oss` process plays the operating system: it launches and manages `worker` processes, keeps a simulated system clock in shared memory, and talks to its workers through message queues. Each project builds on the one before it, ending with a scheduler, deadlock detection and virtual memory.
 
 | Project | What it does | Key concepts |
 |---|---|---|
@@ -26,6 +26,6 @@ Each project's `README.txt` lists its options, an example run and any known issu
 
 ## About this coursework
 
-These were written for UMSL's CS 4760 and tested on the department's Linux server.
+These were written as coursework for my Operating Systems class and tested on a Linux server.
 
 Nathan Rose: [GitHub](https://github.com/nrose-dev314) · [LinkedIn](https://www.linkedin.com/in/nathan-rose-301461322/)
